@@ -1,6 +1,6 @@
 cask "usage-tracker" do
-  version "1.3.0"
-  sha256 "4d2e7226e097cb22ebb153a9568dfc966a6a4060d1928b23251a63fe9883800d"
+  version "1.4.0"
+  sha256 "9130df28955ec44f56a98ce9d2e5ef5c2e41a0d45920f4dc8a7ddadf8efa4c7a"
 
   url "https://github.com/MMSs/usage-tracker/releases/download/v#{version}/Usage-Tracker-#{version}.zip"
   name "Usage Tracker"
